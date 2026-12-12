@@ -82,7 +82,7 @@
   </div>
 
   <!-- GALLERY SECTION AND MASONRY GRID -->
-  <section class="section-padding reveal" style="padding-top: 10rem;">
+  <section class="section-padding reveal gallery-page-section" style="padding-top: 10rem;">
     <div class="container">
       
       <!-- Premium Editorial Header -->
@@ -371,11 +371,12 @@
 
           items.forEach(item => {
             const cat = item.getAttribute('data-category');
+            item.style.display = '';
             if (filter === 'all' || cat === filter) {
-              item.style.display = 'block';
+              item.classList.remove('is-hidden');
               setTimeout(() => item.style.opacity = '1', 50);
             } else {
-              item.style.display = 'none';
+              item.classList.add('is-hidden');
               item.style.opacity = '0';
             }
           });

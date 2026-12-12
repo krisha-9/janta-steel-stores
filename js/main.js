@@ -367,10 +367,19 @@ function initMobileMenu() {
   const toggle = document.querySelector('.menu-toggle');
   if (!toggle) return;
 
+  let backdrop = document.querySelector('.mobile-menu-backdrop');
+  if (!backdrop) {
+    backdrop = document.createElement('div');
+    backdrop.className = 'mobile-menu-backdrop';
+    backdrop.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(backdrop);
+  }
+
   let drawer = document.querySelector('.mobile-menu-drawer');
   if (!drawer) {
     drawer = document.createElement('div');
     drawer.className = 'mobile-menu-drawer';
+    drawer.setAttribute('aria-hidden', 'true');
     
     // Dynamically clone primary links to avoid manual synchronization issues
     const primaryLinks = document.querySelectorAll('.nav-links > li > a');
@@ -386,8 +395,8 @@ function initMobileMenu() {
     drawer.innerHTML = `
       <ul class="mobile-menu-links">
         ${linksHtml}
-        <li class="mobile-menu-item" style="margin-top: 1.5rem;">
-          <a href="quote.html" class="btn btn-primary js-open-quote-modal" style="padding: 1rem 2rem; font-size: 0.8rem;">Get Quote</a>
+        <li class="mobile-menu-item mobile-menu-cta-item">
+          <a href="quote.html" class="btn btn-primary js-open-quote-modal">Get Quote</a>
         </li>
       </ul>
       <div class="mobile-menu-footer">
@@ -400,17 +409,46 @@ function initMobileMenu() {
   // Initialize screen reader state
   toggle.setAttribute('aria-expanded', 'false');
 
+  const closeMenu = (restoreScroll = true) => {
+    toggle.classList.remove('active');
+    drawer.classList.remove('active');
+    backdrop.classList.remove('active');
+    toggle.setAttribute('aria-expanded', 'false');
+    drawer.setAttribute('aria-hidden', 'true');
+    toggle.setAttribute('aria-label', 'Open mobile menu');
+
+    if (restoreScroll) {
+      if (typeof lenisInstance !== 'undefined') lenisInstance.start();
+      document.documentElement.style.overflow = '';
+      document.body.style.overflow = '';
+    }
+  };
+
   toggle.addEventListener('click', () => {
     const isActive = toggle.classList.toggle('active');
     drawer.classList.toggle('active', isActive);
+    backdrop.classList.toggle('active', isActive);
     toggle.setAttribute('aria-expanded', isActive ? 'true' : 'false');
+    drawer.setAttribute('aria-hidden', isActive ? 'false' : 'true');
+    toggle.setAttribute('aria-label', isActive ? 'Close mobile menu' : 'Open mobile menu');
 
     if (isActive) {
       if (typeof lenisInstance !== 'undefined') lenisInstance.stop();
+      document.documentElement.style.overflow = 'hidden';
       document.body.style.overflow = 'hidden';
     } else {
       if (typeof lenisInstance !== 'undefined') lenisInstance.start();
+      document.documentElement.style.overflow = '';
       document.body.style.overflow = '';
+    }
+  });
+
+  backdrop.addEventListener('click', () => closeMenu(true));
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && drawer.classList.contains('active')) {
+      closeMenu(true);
+      toggle.focus();
     }
   });
 
@@ -418,13 +456,7 @@ function initMobileMenu() {
   const drawerLinks = drawer.querySelectorAll('.mobile-menu-link, .btn');
   drawerLinks.forEach(link => {
     link.addEventListener('click', () => {
-      toggle.classList.remove('active');
-      drawer.classList.remove('active');
-      toggle.setAttribute('aria-expanded', 'false');
-      if (!link.classList.contains('js-open-quote-modal')) {
-        if (typeof lenisInstance !== 'undefined') lenisInstance.start();
-        document.body.style.overflow = '';
-      }
+      closeMenu(!link.classList.contains('js-open-quote-modal'));
     });
   });
 }
