@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@1,500;1,600&display=swap"
+    rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get Quote | Janta Steel Stores | Over 40 Years of Structural Excellence</title>
+
+  <!-- SEO Metadata -->
+  <meta name="description"
+    content="Calculate and request volume quotes for TMT rebars, heavy columns, MS pipes, and sheets. Instant industrial & commercial estimations from Janta Steel Stores.">
+
+  <!-- CDNs -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11.1.1/swiper-bundle.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lightgallery@2.7.2/css/lightgallery-bundle.min.css">
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Get Quote | Janta Steel Stores">
+</head>
+
+<body>
+
+
+
+  <!-- DYNAMIC LOGO LOADER (FORGING METAL EFFECT) -->
+  <div id="page-loader" role="status" aria-label="Forging Janta Steel logo">
+    <div class="loader-assembly" aria-hidden="true"></div>
+    <div class="loader-sparks-wrap" aria-hidden="true"></div>
+    <div class="loader-content-wrap">
+      <div class="loader-logo-forge">
+        <div class="loader-title">
+          <span class="loader-janta">JANTA</span>
+          <span class="loader-steel">STEEL STORES</span>
+        </div>
+      </div>
+      <div class="loader-subtitle">
+        QUALITY STEEL | TRUSTED SERVICE | STRONGER TOGETHER
+      </div>
+    </div>
+  </div>
+
+  <!-- TOP SCROLL PROGRESS BAR -->
+  <div class="scroll-progress-indicator-bar" aria-hidden="true"></div>
+
+  <!-- NAVIGATION BAR -->
+  <nav class="navbar" aria-label="Main Navigation">
+    <div class="navbar-container">
+      <a href="index.html" class="logo">
+        <img src="assets/logo.jpg" alt="Janta Steel Stores Logo" class="navbar-logo-img">
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About Us</a></li>
+        <li><a href="products.html" class="nav-link">Products</a></li>
+        <li><a href="index.html#contact-section" class="nav-link">Contact</a></li>
+        <li class="nav-cta-li"><a href="quote.html" class="nav-btn-quote active" data-cursor="quote">Get Quote</a></li>
+      </ul>
+      <button class="menu-toggle" aria-label="Open mobile menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- SEARCH OVERLAY MODAL -->
+  <div class="search-overlay" id="search-overlay" aria-hidden="true" role="dialog">
+    <button class="search-close" id="search-close" aria-label="Close search overlay">×</button>
+    <div class="search-container">
+      <input type="text" id="global-search-input" class="search-input" placeholder="Search Janta Steel products..."
+        autocomplete="off">
+      <p style="color: var(--text-muted); margin-top: 1rem; font-size: 0.9rem;">Press Enter to search catalog</p>
+    </div>
+  </div>
+
+  <!-- FORM CONTAINER -->
+  <section class="section-padding reveal premium-quote-section" style="padding: 10rem 0 5rem;">
+    <div class="container" style="max-width: 1200px;">
+
+      <!-- Premium Editorial Header -->
+      <div class="premium-form-header">
+        <h2 class="premium-form-title">Request a Custom Quote</h2>
+        <p class="premium-form-subtitle">Tell us your project requirements and our steel experts will prepare the best
+          quotation with the right products, dimensions and pricing.</p>
+      </div>
+
+      <div class="premium-quote-card">
+        <form class="janta-inquiry-form" novalidate>
+          <div class="premium-form-grid">
+
+            <div class="premium-form-row">
+              <div class="form-group">
+                <label class="form-label" for="quote-name">Contact Person Name *</label>
+                <input type="text" id="quote-name" name="name" class="form-control" placeholder="E.g. Mehul Patel"
+                  required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="quote-phone">Phone Number *</label>
+                <input type="tel" id="quote-phone" name="phone" class="form-control" placeholder="E.g. 9999988888"
+                  required>
+              </div>
+            </div>
+
+            <div class="premium-form-row">
+              <div class="form-group">
+                <label class="form-label" for="quote-email">Email Address *</label>
+                <input type="email" id="quote-email" name="email" class="form-control" placeholder="E.g. pm@firm.com"
+                  required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="quote-city">Site Delivery Location *</label>
+                <input type="text" id="quote-city" name="city" class="form-control" placeholder="E.g. Ahmedabad"
+                  required>
+              </div>
+            </div>
+
+            <div class="premium-form-row">
+              <div class="form-group">
+                <label class="form-label" for="quote-product">Select Product Category *</label>
+                <div class="select-wrapper">
+                  <select id="quote-product" name="product" class="form-control" required>
+                    <option value="" disabled selected>Select category...</option>
+                    <option value="TMT Bars">TMT Bars</option>
+                    <option value="MS Pipes">MS Pipes</option>
+                    <option value="Structural Sections">Structural Sections</option>
+                    <option value="Angles">Angles</option>
+                    <option value="Channels">Channels</option>
+                    <option value="Beams">Beams</option>
+                    <option value="Sheets & Plates">Sheets & Plates</option>
+                    <option value="GI Sheets">GI Sheets</option>
+                    <option value="Color Coated Sheets">Color Coated Sheets</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="quote-quantity">Estimated Quantity *</label>
+                <input type="text" id="quote-quantity" name="quantity" class="form-control"
+                  placeholder="Example: 50 MT / 120 Pieces / 200 Sheets" required>
+              </div>
+            </div>
+
+            <div class="form-group full-width-field">
+              <label class="form-label" for="quote-message">Project Requirements (Optional)</label>
+              <textarea id="quote-message" name="message" class="form-control"
+                placeholder="Example: Dimensions, thickness, grade, delivery timeline, brand preference..."></textarea>
+            </div>
+
+            <div class="submit-btn-wrap">
+              <button type="submit" class="premium-submit-btn form-submit-btn" data-cursor="quote">
+                <span>Request Free Quote</span>
+              </button>
+            </div>
+
+          </div>
+        </form>
+
+        <!-- Trust Badges -->
+        <div class="premium-trust-badges">
+          <div class="trust-badge-item">
+            <span class="badge-icon">✔</span> Authorized Dealer
+          </div>
+          <div class="trust-badge-item">
+            <span class="badge-icon">✔</span> Genuine Price
+          </div>
+          <div class="trust-badge-item">
+            <span class="badge-icon">✔</span> Timely Delivery Across Gujarat
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+
+  <!-- FOOTER -->
+  <footer class="footer-corporate">
+    <div class="footer-corporate-container">
+      <div class="footer-corporate-grid">
+        
+        <!-- LEFT SIDE (45%) -->
+        <div class="footer-corp-left">
+          <h2 class="footer-corp-heading">
+            <span class="accent-red">Steel</span> You Can Rely On.
+          </h2>
+          <div class="footer-corp-socials">
+            <!-- 1. WhatsApp -->
+            <a href="https://wa.me/919426032523?text=Hello%20Janta%20Steel%20Stores" target="_blank" class="footer-corp-social-btn" aria-label="WhatsApp">
+              <svg class="footer-brand-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#25D366" d="M12.008.01C5.397.01.06 5.348.057 12.001c0 2.097.546 4.142 1.587 5.946L0 24l6.245-1.637A11.94 11.94 0 0 0 12.004 24h.005c6.613 0 11.949-5.34 11.953-11.997.002-3.204-1.239-6.216-3.505-8.484A11.95 11.95 0 0 0 12.008.01z"/>
+                <path fill="#FFFFFF" d="M17.343 14.54c-.29-.145-1.713-.846-1.977-.942-.266-.097-.459-.145-.653.146-.193.29-.75.942-.919 1.134-.168.193-.337.218-.627.073-2.9-1.458-4.02-2.148-5.63-4.912-.128-.218-.016-.335.093-.443.098-.098.218-.266.327-.397.11-.13.145-.218.218-.364.073-.145.037-.266-.018-.364-.055-.097-.459-1.107-.63-1.517-.166-.402-.349-.348-.48-.348-.124-.002-.266-.002-.407-.002-.142 0-.372.053-.566.266-.194.212-.74.723-.74 1.761 0 1.039.755 2.04 1.09 2.492.336.452 1.488 2.275 3.602 3.187 1.761.761 2.378.852 3.23.727.42-.061 1.353-.553 1.543-1.085.19-.533.19-1.011.134-1.107-.057-.097-.218-.145-.508-.29z"/>
+              </svg>
+            </a>
+            <!-- 2. Email -->
+            <a href="mailto:jantasteelstores.999@gmail.com" class="footer-corp-social-btn" aria-label="Email">
+              <svg class="footer-brand-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2.5" fill="#111827"/>
+                <path d="M2.8 5.2L12 12.2L21.2 5.2" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <!-- 3. Phone -->
+            <a href="tel:+919426032523" class="footer-corp-social-btn" aria-label="Phone">
+              <svg class="footer-brand-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#C62828" d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/>
+              </svg>
+            </a>
+            <!-- 4. Instagram -->
+            <a href="https://instagram.com/janta_steel_stores_" target="_blank" rel="noopener noreferrer" class="footer-corp-social-btn" aria-label="Instagram">
+              <svg class="footer-brand-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <defs>
+                  <radialGradient id="ig-footer-grad" cx="30%" cy="107%" r="150%">
+                    <stop offset="0%" stop-color="#fdf497"/>
+                    <stop offset="5%" stop-color="#fdf497"/>
+                    <stop offset="45%" stop-color="#fd5949"/>
+                    <stop offset="60%" stop-color="#d6249f"/>
+                    <stop offset="90%" stop-color="#285AEB"/>
+                  </radialGradient>
+                </defs>
+                <rect x="2" y="2" width="20" height="20" rx="5.5" fill="url(#ig-footer-grad)"/>
+                <rect x="5.5" y="5.5" width="13" height="13" rx="3.8" fill="none" stroke="#FFFFFF" stroke-width="1.75"/>
+                <circle cx="12" cy="12" r="3.1" fill="none" stroke="#FFFFFF" stroke-width="1.75"/>
+                <circle cx="16.1" cy="7.9" r="1.05" fill="#FFFFFF"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- RIGHT SIDE (55%) -->
+        <div class="footer-corp-right">
+          
+          <!-- Column 1: Company -->
+          <div class="footer-corp-col">
+            <h3 class="footer-corp-title">Company</h3>
+            <ul class="footer-corp-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="products.html">Products</a></li>
+              <li><a href="index.html#contact-section">Contact</a></li>
+              <li><a href="quote.html">Request Quote</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 2: Products -->
+          <div class="footer-corp-col">
+            <h3 class="footer-corp-title">Products</h3>
+            <ul class="footer-corp-links">
+              <li><a href="products.html?filter=reinforcement">TMT Bars</a></li>
+              <li><a href="products.html?filter=structural">Angles</a></li>
+              <li><a href="products.html?filter=structural">Channels</a></li>
+              <li><a href="products.html?filter=piping">Pipes & Tubes</a></li>
+              <li><a href="products.html?filter=sheets">Sheets & Plates</a></li>
+              <li><a href="products.html?filter=structural">Beams</a></li>
+              <li><a href="products.html?filter=sheets">GI Sheets</a></li>
+              <li><a href="products.html?filter=structural">Structural Sections</a></li>
+              <li><a href="products.html?filter=piping">MS Pipes</a></li>
+              <li><a href="products.html?filter=sheets">E250 / E350 Plates</a></li>
+              <li><a href="products.html?filter=reinforcement">Fusion Bonded Epoxy Coated TMT Bars</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 3: Support -->
+          <div class="footer-corp-col">
+            <h3 class="footer-corp-title">Support</h3>
+            <div class="footer-corp-support-info">
+              
+              <div class="footer-corp-support-item">
+                <span class="footer-corp-support-label">Phone Numbers</span>
+                <p class="footer-corp-support-value">
+                  <a href="tel:+919427340899">+91 94273 40899</a><br>
+                  <a href="tel:+919426032523">+91 94260 32523</a><br>
+                  <a href="tel:+919429751299">+91 94297 51299</a>
+                </p>
+              </div>
+
+              <div class="footer-corp-support-item">
+                <span class="footer-corp-support-label">Business Hours</span>
+                <p class="footer-corp-support-value">
+                  Monday – Saturday<br>
+                  9:00 AM – 7:00 PM<br>
+                  Sunday: Closed
+                </p>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Divider line -->
+      <hr class="footer-corp-divider">
+
+      <!-- Bottom Brand and Copyright Area -->
+      <div class="footer-corp-bottom">
+        <h2 class="footer-corp-brand"><span class="accent-red">Janta</span> Steel Stores</h2>
+        <p class="footer-corp-copyright">
+          &copy; 2026 Janta Steel Stores. All Rights Reserved. Designed by <span class="author-highlight">Krisha Mehta</span>
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- FLOATING WIDGETS -->
+  <div class="floating-actions-container">
+    <a href="https://wa.me/919426032523?text=Hello%20Janta%20Steel%20Stores%2C%20I%20would%20like%20to%20request%20a%20quotation%20for..."
+      class="float-btn float-whatsapp-new" target="_blank" aria-label="WhatsApp" data-cursor="chat">
+      <svg class="whatsapp-float-svg" viewBox="0 0 24 24" aria-hidden="true">
+        <path fill="#25D366" d="M12.008.01C5.397.01.06 5.348.057 12.001c0 2.097.546 4.142 1.587 5.946L0 24l6.245-1.637A11.94 11.94 0 0 0 12.004 24h.005c6.613 0 11.949-5.34 11.953-11.997.002-3.204-1.239-6.216-3.505-8.484A11.95 11.95 0 0 0 12.008.01z"/>
+        <path fill="#FFFFFF" d="M17.343 14.54c-.29-.145-1.713-.846-1.977-.942-.266-.097-.459-.145-.653.146-.193.29-.75.942-.919 1.134-.168.193-.337.218-.627.073-2.9-1.458-4.02-2.148-5.63-4.912-.128-.218-.016-.335.093-.443.098-.098.218-.266.327-.397.11-.13.145-.218.218-.364.073-.145.037-.266-.018-.364-.055-.097-.459-1.107-.63-1.517-.166-.402-.349-.348-.48-.348-.124-.002-.266-.002-.407-.002-.142 0-.372.053-.566.266-.194.212-.74.723-.74 1.761 0 1.039.755 2.04 1.09 2.492.336.452 1.488 2.275 3.602 3.187 1.761.761 2.378.852 3.23.727.42-.061 1.353-.553 1.543-1.085.19-.533.19-1.011.134-1.107-.057-.097-.218-.145-.508-.29z"/>
+      </svg>
+    </a>
+    <a href="tel:+919426032523" class="float-btn float-phone-new" aria-label="Call" data-cursor="call">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="color: #111827;">
+        <path
+          d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+        </path>
+      </svg>
+    </a>
+    <button class="float-btn float-scroll-top-new" aria-label="Top" data-cursor="top">
+      <svg class="progress-ring" width="64" height="64" aria-hidden="true"
+        style="position: absolute; top:0; left:0; transform: rotate(-90deg);">
+        <circle class="progress-ring-circle" stroke="var(--accent-red)" stroke-width="3" fill="transparent" r="28"
+          cx="32" cy="32" />
+      </svg>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+        style="position: relative; z-index: 10; color: #111827;">
+        <line x1="12" y1="19" x2="12" y2="5"></line>
+        <polyline points="5 12 12 5 19 12"></polyline>
+      </svg>
+    </button>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/split-type"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11.1.1/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lightgallery@2.7.2/lightgallery.min.js"></script>
+
+  <script src="js/main.js"></script>
+  <script src="js/quote.js"></script>
+
+  <!-- Sizing buttons hooks -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const qtyInput = document.getElementById('quote-quantity');
+      const plusBtn = document.getElementById('qty-plus');
+      const minusBtn = document.getElementById('qty-minus');
+
+      // Auto select product from URL param
+      const urlParams = new URLSearchParams(window.location.search);
+      const productParam = urlParams.get('product');
+      if (productParam) {
+        const prodSelect = document.getElementById('quote-product');
+        if (prodSelect) {
+          prodSelect.value = productParam;
+        }
+      }
+
+      if (plusBtn && minusBtn && qtyInput) {
+        plusBtn.addEventListener('click', () => {
+          let val = parseInt(qtyInput.value);
+          if (isNaN(val)) val = 10;
+          qtyInput.value = (val + 5) + ' Tons';
+        });
+
+        minusBtn.addEventListener('click', () => {
+          let val = parseInt(qtyInput.value);
+          if (isNaN(val)) val = 10;
+          if (val > 5) {
+            qtyInput.value = (val - 5) + ' Tons';
+          }
+        });
+      }
+    });
+  </script>
+</body>
+
+</html>

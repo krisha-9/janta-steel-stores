@@ -1,0 +1,1291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@1,500;1,600&display=swap"
+    rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Janta Steel Stores | Engineering The Future With Steel</title>
+
+  <!-- SEO Metadata -->
+  <meta name="description"
+    content="Janta Steel Stores supplies industrial & commercial project construction and structural steel since 1986. Over 40 years of trust. Get certified TMT bars, H-beams, MS pipes, and custom sheets.">
+  <meta name="keywords"
+    content="Janta Steel Stores, Janta Steel Ahmedabad, TMT Rebars, MS Pipes, Beams, Channels, JSW, Tata Steel, Structural Engineering">
+  <meta name="author" content="Janta Steel Stores">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jantasteel.com/">
+  <meta property="og:title" content="Janta Steel Stores | Over 40 Years of Structural Excellence">
+  <meta property="og:description"
+    content="Premium industrial & commercial steel distributor. Sourcing certified structural and reinforcement steel direct from factories.">
+  <meta property="og:image"
+    content="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&q=80&w=800">
+
+  <!-- Library CDNs Stylesheets -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11.1.1/swiper-bundle.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lightgallery@2.7.2/css/lightgallery-bundle.min.css">
+
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Structural Supplier Schema (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SteelSupplier",
+    "name": "Janta Steel Stores",
+    "image": "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&q=80&w=800",
+    "telephone": "+919426032523",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "606, Surya Icon, Nr. AEC Flyover, Naranpura",
+      "addressLocality": "Ahmedabad",
+      "addressRegion": "Gujarat",
+      "postalCode": "380013",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "23.0583",
+      "longitude": "72.5517"
+    },
+    "url": "https://jantasteel.com",
+    "foundingDate": "1986",
+    "knowsAbout": ["TMT Bars", "Structural Steel", "MS Pipes", "Steel Sheets", "Industrial Steel Supply"]
+  }
+  </script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f5f5f5;
+    }
+
+    .nav-cta {
+      background: #1a3a5c;
+      color: #fff;
+      border: none;
+      padding: 11px 24px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .nav-cta:hover {
+      background: #14304f;
+    }
+
+    /* ── HERO ── */
+    .hero-section {
+      position: relative;
+      display: flex;
+      width: 100%;
+      min-height: 100vh;
+      height: auto;
+      overflow: hidden;
+      background: #0d1117;
+    }
+
+    .hero-left {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 50%;
+      height: 100%;
+      background: linear-gradient(rgba(13, 17, 23, 0.15), rgba(13, 17, 23, 0.15)),
+        url('https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&q=85&w=1600') no-repeat center center / cover;
+      transform: translateX(-100%);
+      animation: slideInLeft 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .hero-right {
+      position: relative;
+      margin-left: auto;
+      width: 60%;
+      min-height: 100vh;
+      height: auto;
+      background: #FAFAFA;
+      display: flex;
+      align-items: center;
+      padding: 120px 80px 60px 140px;
+      clip-path: polygon(15% 0, 100% 0, 100% 100%, 0% 100%);
+      transform: translateX(100%);
+      animation: slideInRight 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      z-index: 2;
+    }
+
+    .hero-content {
+      max-width: 520px;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeInUpContent 1s cubic-bezier(0.16, 1, 0.3, 1) forwards 0.8s;
+    }
+
+    .hero-eyebrow {
+      font-size: 13px;
+      font-weight: 700;
+      color: #c41e3a;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .hero-headline {
+      font-family: 'Times New Roman', Times, serif;
+      font-size: clamp(2.8rem, 5vw, 4.5rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      color: #1a1a1a;
+      margin-bottom: 24px;
+    }
+
+    .hero-headline .hl-line {
+      display: block;
+    }
+
+    .hero-headline .hl-italic {
+      display: block;
+      font-style: italic;
+      color: #c41e3a;
+      font-weight: 900;
+    }
+
+    .hero-divider {
+      width: 60px;
+      height: 3px;
+      background: #c41e3a;
+      margin-bottom: 28px;
+    }
+
+    .hero-desc {
+      font-size: 16px;
+      line-height: 1.8;
+      color: #4b5563;
+      font-weight: 400;
+    }
+
+    .hero-explore-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 26px;
+      padding: 12px 24px;
+      background: #C62828;
+      color: #FFFFFF;
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      text-decoration: none;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(198, 40, 40, 0.16);
+      transition: background-color 0.25s ease, transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s ease;
+    }
+
+    .hero-explore-btn:hover {
+      background: #A91B1B;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(198, 40, 40, 0.25);
+    }
+
+    @keyframes slideInLeft {
+      to {
+        transform: translateX(0);
+      }
+    }
+
+    @keyframes slideInRight {
+      to {
+        transform: translateX(0);
+      }
+    }
+
+    @keyframes fadeInUpContent {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 1366px) {
+      .hero-right {
+        padding: 110px 60px 50px 110px;
+      }
+    }
+
+    @media (max-width: 1024px) {
+      .hero-right {
+        width: 65%;
+        padding: 105px 40px 50px 80px;
+        clip-path: polygon(10% 0, 100% 0, 100% 100%, 0% 100%);
+      }
+      .hero-left {
+        width: 45%;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hero-section {
+        flex-direction: column;
+        height: auto;
+        min-height: 100vh;
+        display: flex;
+      }
+
+      .hero-left {
+        position: relative;
+        width: 100%;
+        height: 350px;
+        order: 2; /* Image at the bottom */
+        transform: translateY(30px);
+        opacity: 0;
+        animation: fadeInUpContent 1s cubic-bezier(0.16, 1, 0.3, 1) forwards 0.8s;
+      }
+
+      .hero-right {
+        position: relative;
+        margin-left: 0;
+        width: 100%;
+        min-height: auto;
+        height: auto;
+        justify-content: center;
+        padding: 105px 24px 40px 24px;
+        clip-path: none;
+        order: 1; /* Content at the top */
+        transform: translateY(30px);
+        opacity: 0;
+        animation: fadeInUpContent 1s cubic-bezier(0.16, 1, 0.3, 1) forwards 0.4s;
+        z-index: 2;
+      }
+
+      .hero-headline {
+        font-size: clamp(2rem, 8vw, 2.8rem) !important;
+        text-align: center;
+      }
+
+      .hero-eyebrow,
+      .hero-desc {
+        text-align: center;
+      }
+
+      .hero-divider {
+        margin-left: auto;
+        margin-right: auto;
+      }
+    }
+
+    @keyframes slideInTopMobile {
+      to {
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes slideInBottomMobile {
+      to {
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+
+
+  <!-- DYNAMIC LOGO LOADER (FORGING METAL EFFECT) -->
+  <div id="page-loader" role="status" aria-label="Forging Janta Steel logo">
+    <div class="loader-assembly" aria-hidden="true"></div>
+    <div class="loader-sparks-wrap" aria-hidden="true"></div>
+    <div class="loader-content-wrap">
+      <div class="loader-logo-forge">
+        <div class="loader-title">
+          <span class="loader-janta">JANTA</span>
+          <span class="loader-steel">STEEL STORES</span>
+        </div>
+      </div>
+      <div class="loader-subtitle">
+        QUALITY STEEL | TRUSTED SERVICE | STRONGER TOGETHER
+      </div>
+    </div>
+  </div>
+
+  <!-- TOP SCROLL PROGRESS BAR -->
+  <div class="scroll-progress-indicator-bar" aria-hidden="true"></div>
+
+
+  <!-- ==========================================================================
+     1. HERO SECTION (100VH CINEMATIC MOVEMENT)
+     ========================================================================== */ -->
+
+  <!-- NAVBAR -->
+  <nav class="navbar" aria-label="Main Navigation">
+    <div class="navbar-container">
+      <a href="index.html" class="logo">
+        <img src="assets/logo.jpg" alt="Janta Steel Stores Logo" class="navbar-logo-img">
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="about.html" class="nav-link">About Us</a></li>
+        <li><a href="products.html" class="nav-link">Products</a></li>
+        <li><a href="#contact-section" class="nav-link">Contact</a></li>
+        <li class="nav-cta-li"><a href="quote.html" class="nav-btn-quote" data-cursor="quote">Get Quote</a></li>
+      </ul>
+      <button class="menu-toggle" aria-label="Open mobile menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section">
+
+    <!-- LEFT SIDE (VISUAL ONLY) -->
+    <div class="hero-left"></div>
+
+    <!-- RIGHT SIDE (CONTENT) -->
+    <div class="hero-right">
+      <div class="hero-content">
+        <p class="hero-eyebrow">Since 1986 · 40+ Years</p>
+        <h1 class="hero-headline">
+          <span class="hl-line">Most Trusted</span>
+          <span class="hl-line">Steel</span>
+          <span class="hl-italic">Partner</span>
+        </h1>
+        <div class="hero-divider"></div>
+        <p class="hero-desc">
+          High-strength steel for construction, industrial and infrastructure projects, sourced directly from primary
+          mills.
+        </p>
+        <a href="products.html" class="hero-explore-btn">Explore Products</a>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ==========================================================================
+     ABOUT JANTA STEEL
+     ========================================================================== */ -->
+  <section class="about-janta-steel" id="about-section">
+    <div class="container">
+      <div class="about-layout">
+        <div class="about-left">
+          <span class="contact-badge">OUR LEGACY</span>
+          <h2 class="about-title">Where Quality<br>Meets Commitment</h2>
+          <p class="about-desc">
+            From the first consultation to the final delivery, you get practical advice and a smooth buying process,
+            matched to what your project needs.
+          </p>
+        </div>
+        <div class="about-right">
+          <div class="about-image-container">
+            <img src="assets/janta_steel_office.png" alt="Janta Steel Stores office interior with logo wall">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+     2. WHY CHOOSE US
+     ========================================================================== -->
+  <section class="why-choose-us-rebuilt" id="why-choose-section">
+    <div class="wcu-container-new">
+
+      <!-- LEFT COLUMN -->
+      <div class="wcu-left-column">
+        <div class="wcu-label-wrap">
+          <span class="wcu-small-label">WHY CHOOSE US</span>
+        </div>
+
+        <h2 class="wcu-main-heading">
+          Why Builders<br>Choose Janta Steel Stores<span class="wcu-dot"></span>
+        </h2>
+
+        <p class="wcu-description-para">
+          Certified steel, clear pricing and dependable delivery, on every order.
+        </p>
+
+        <!-- Interactive Visual Stack -->
+        <div class="wcu-left-visuals">
+          <div class="wcu-bg-year">1986</div>
+          <img src="assets/why_choose_us_custom.jpg"
+            alt="Premium corporate structural steel and industrial inventory showcase" class="wcu-steel-image"
+            loading="lazy" decoding="async">
+          <!-- Badge is completely removed as requested -->
+        </div>
+      </div>
+
+      <!-- RIGHT COLUMN -->
+      <div class="wcu-right-column">
+        <div class="wcu-cards-grid">
+
+          <!-- Feature 01 -->
+          <div class="wcu-feature-block">
+            <div class="wcu-icon-outer">
+              <div class="wcu-icon-inner">
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-shield-check" width="32"
+                  height="32" viewBox="0 0 24 24" stroke-width="1.5" stroke="#ffffff" fill="none" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                  <path d="M12 3a12 12 0 0 0 8.5 3a12 12 0 0 1 -8.5 15a12 12 0 0 1 -8.5 -15a12 12 0 0 0 8.5 -3" />
+                  <path d="M9 11l2 2l4 -4" />
+                </svg>
+              </div>
+            </div>
+            <div class="wcu-card-faded-num">01</div>
+            <div class="wcu-card-red-accent-line"></div>
+            <h3 class="wcu-card-title-text">MILL-CERTIFIED<br>STEEL</h3>
+            <p class="wcu-card-desc-text">A test certificate comes with every order.</p>
+          </div>
+
+          <!-- Feature 02 -->
+          <div class="wcu-feature-block">
+            <div class="wcu-icon-outer">
+              <div class="wcu-icon-inner">
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-truck" width="32"
+                  height="32" viewBox="0 0 24 24" stroke-width="1.5" stroke="#ffffff" fill="none" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                  <circle cx="7" cy="17" r="2" />
+                  <circle cx="17" cy="17" r="2" />
+                  <path d="M5 17h-2v-11a1 1 0 0 1 1 -1h9v12m-4 0h6m4 0h2v-6h-8m0 -5h5l3 5" />
+                </svg>
+              </div>
+            </div>
+            <div class="wcu-card-faded-num">02</div>
+            <div class="wcu-card-red-accent-line"></div>
+            <h3 class="wcu-card-title-text">ON-TIME<br>DISPATCH</h3>
+            <p class="wcu-card-desc-text">Logistics planned around your site schedule.</p>
+          </div>
+
+          <!-- Feature 03 -->
+          <div class="wcu-feature-block">
+            <div class="wcu-icon-outer">
+              <div class="wcu-icon-inner">
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-currency-rupee" width="32"
+                  height="32" viewBox="0 0 24 24" stroke-width="1.5" stroke="#ffffff" fill="none" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                  <path d="M18 5h-11h1a4 4 0 0 1 0 8h-1l6 6" />
+                  <path d="M7 9l11 0" />
+                </svg>
+              </div>
+            </div>
+            <div class="wcu-card-faded-num">03</div>
+            <div class="wcu-card-red-accent-line"></div>
+            <h3 class="wcu-card-title-text">CLEAR<br>QUOTATIONS</h3>
+            <p class="wcu-card-desc-text">The quoted price is the billed price. No hidden charges.</p>
+          </div>
+
+          <!-- Feature 04 -->
+          <div class="wcu-feature-block">
+            <div class="wcu-icon-outer">
+              <div class="wcu-icon-inner">
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-medal" width="32"
+                  height="32" viewBox="0 0 24 24" stroke-width="1.5" stroke="#ffffff" fill="none" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                  <path d="M12 4v3" />
+                  <path d="M12 12m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+                  <path d="M12 15l-1.5 5l1.5 -1l1.5 1z" />
+                  <path d="M10 6l1.5 1.5" />
+                  <path d="M14 6l-1.5 1.5" />
+                </svg>
+              </div>
+            </div>
+            <div class="wcu-card-faded-num">04</div>
+            <div class="wcu-card-red-accent-line"></div>
+            <h3 class="wcu-card-title-text">EXPERIENCE<br>SINCE 1986</h3>
+            <p class="wcu-card-desc-text">Four decades of market knowledge.</p>
+          </div>
+
+          <!-- Feature 05 -->
+          <div class="wcu-feature-block">
+            <div class="wcu-icon-outer">
+              <div class="wcu-icon-inner">
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-users" width="32"
+                  height="32" viewBox="0 0 24 24" stroke-width="1.5" stroke="#ffffff" fill="none" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M3 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                  <path d="M21 21v-2a4 4 0 0 0 -3 -3.85" />
+                </svg>
+              </div>
+            </div>
+            <div class="wcu-card-faded-num">05</div>
+            <div class="wcu-card-red-accent-line"></div>
+            <h3 class="wcu-card-title-text">PROJECTS OF<br>EVERY KIND</h3>
+            <p class="wcu-card-desc-text">Residential, commercial and industrial.</p>
+          </div>
+
+          <!-- Feature 06 -->
+          <div class="wcu-feature-block">
+            <div class="wcu-icon-outer">
+              <div class="wcu-icon-inner">
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-headset" width="32"
+                  height="32" viewBox="0 0 24 24" stroke-width="1.5" stroke="#ffffff" fill="none" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                  <rect x="4" y="13" rx="2" width="4" height="6" />
+                  <rect x="16" y="13" rx="2" width="4" height="6" />
+                  <path d="M4 15v-3a8 8 0 0 1 16 0v3" />
+                  <path d="M18 19c0 1.657 -2.686 3 -6 3" />
+                </svg>
+              </div>
+            </div>
+            <div class="wcu-card-faded-num">06</div>
+            <div class="wcu-card-red-accent-line"></div>
+            <h3 class="wcu-card-title-text">RIGHT<br>GUIDANCE</h3>
+            <p class="wcu-card-desc-text">Help from choosing the material to final delivery.</p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+     3. BRAND SHOWCASE
+     ========================================================================== -->
+  <section class="brand-showcase" id="brands-showcase">
+    <div class="container">
+
+      <!-- Header -->
+      <div class="brand-showcase-header">
+        <span class="wcu-eyebrow">TRUSTED BRANDS</span>
+        <h2 class="brand-showcase-title">ALL LEADING BRANDS</h2>
+        <p class="brand-showcase-desc">
+          Every steel product we supply is selected with care, sourced from trusted manufacturers, and delivered with
+          the commitment that has defined Janta Steel Stores for over 40 years.
+        </p>
+      </div>
+
+      <!-- Logo Grid (21 Tiles matching the reference image precisely) -->
+      <div class="brand-logo-grid">
+
+        <!-- 1. STEEFO TMT -->
+        <div class="brand-logo-tile" title="STEEFO TMT">
+          <img src="assets/brand_steefo.png" alt="STEEFO TMT Logo">
+        </div>
+
+        <!-- 2. GK TMT -->
+        <div class="brand-logo-tile" title="GK TMT">
+          <svg viewBox="0 0 160 80" width="100%" height="100%">
+            <rect x="35" y="5" width="90" height="50" fill="#0D4C81" rx="8" />
+            <text x="80" y="30" font-family="'Outfit', sans-serif" font-weight="900" font-size="24" fill="#FFFFFF"
+              text-anchor="middle" letter-spacing="0.5">GK</text>
+            <text x="80" y="48" font-family="'Outfit', sans-serif" font-weight="900" font-size="18" fill="#FFFFFF"
+              text-anchor="middle" letter-spacing="0.5">TMT</text>
+            <text x="80" y="70" font-family="'Inter', sans-serif" font-weight="700" font-size="8" fill="#0D4C81"
+              text-anchor="middle">મજબૂતાઈની ઓળખ</text>
+          </svg>
+        </div>
+
+        <!-- 3. BANGA TMT -->
+        <div class="brand-logo-tile" title="BANGA TMT">
+          <svg viewBox="0 0 160 80" width="100%" height="100%">
+            <text x="80" y="32" font-family="'Outfit', sans-serif" font-weight="900" font-size="24" fill="#0B3C73"
+              text-anchor="middle" letter-spacing="1">BANGA</text>
+            <text x="80" y="52" font-family="'Outfit', sans-serif" font-weight="900" font-size="16" fill="#0B3C73"
+              text-anchor="middle" letter-spacing="2">TMT</text>
+            <text x="80" y="68" font-family="'Inter', sans-serif" font-weight="700" font-size="7" fill="#0B3C73"
+              text-anchor="middle" letter-spacing="0.5">STRENGTH & FLEXIBILITY</text>
+          </svg>
+        </div>
+
+        <!-- 4. GOEL TMT -->
+        <div class="brand-logo-tile" title="GOEL TMT">
+          <img src="assets/brand_goel.jpg" alt="GOEL TMT Logo">
+        </div>
+
+        <!-- 5. ATS GOLD TMT -->
+        <div class="brand-logo-tile" title="ATS GOLD TMT">
+          <svg viewBox="0 0 160 80" width="130" height="65">
+            <text x="80" y="30" font-family="'Outfit', sans-serif" font-weight="900" font-size="28" fill="#D71920"
+              text-anchor="middle" letter-spacing="0.5">ATS</text>
+            <text x="80" y="48" font-family="'Outfit', sans-serif" font-weight="900" font-size="14" fill="#B8860B"
+              text-anchor="middle" letter-spacing="1">GOLD TMT</text>
+            <text x="80" y="66" font-family="'Inter', sans-serif" font-weight="800" font-size="7" fill="#0B3C73"
+              text-anchor="middle" letter-spacing="0.5">THE GOLD STANDARD</text>
+          </svg>
+        </div>
+
+        <!-- 6. RAIPUR TMT -->
+        <div class="brand-logo-tile" title="RAIPUR TMT">
+          <img src="assets/brand_raipur.png" alt="RAIPUR TMT Logo">
+        </div>
+
+        <!-- 7. DIAMOND TMT -->
+        <div class="brand-logo-tile" title="DIAMOND TMT">
+          <img src="assets/brand_diamond.png" alt="DIAMOND TMT Logo">
+        </div>
+
+        <!-- 8. GOD PARMESHWAR TMT -->
+        <div class="brand-logo-tile" title="GOD PARMESHWAR TMT">
+          <img src="assets/brand_god_parmeshwar.png" alt="GOD PARMESHWAR TMT Logo">
+        </div>
+
+        <!-- 9. CHALLENGE TMT -->
+        <div class="brand-logo-tile" title="CHALLENGE TMT">
+          <img src="assets/brand_challenge.png" alt="CHALLENGE TMT Logo">
+        </div>
+
+        <!-- 10. SAIL -->
+        <div class="brand-logo-tile" title="SAIL">
+          <img src="assets/brand_sail.png" alt="SAIL Logo">
+        </div>
+
+        <!-- 11. JSW Panther -->
+        <div class="brand-logo-tile" title="JSW Panther">
+          <img src="assets/brand_jsw.png" alt="JSW Panther Logo">
+        </div>
+
+        <!-- 12. RUNGTA TMT -->
+        <div class="brand-logo-tile" title="RUNGTA TMT">
+          <img src="assets/brand_rungta.png" alt="RUNGTA TMT Logo">
+        </div>
+
+        <!-- 13. SR TMX -->
+        <div class="brand-logo-tile" title="SR TMX">
+          <img src="assets/brand_sr.png" alt="SR TMX Logo">
+        </div>
+
+        <!-- 14. ET TMT -->
+        <div class="brand-logo-tile" title="ET TMT">
+          <svg viewBox="0 0 160 80" width="130" height="65">
+            <rect x="25" y="15" width="50" height="28" fill="#D71920" rx="2" />
+            <text x="50" y="35" font-family="'Outfit', sans-serif" font-weight="900" font-size="18" fill="#FFFFFF"
+              text-anchor="middle">ET</text>
+            <rect x="75" y="15" width="60" height="28" fill="#111111" rx="2" />
+            <text x="105" y="35" font-family="'Outfit', sans-serif" font-weight="900" font-size="18" fill="#FFFFFF"
+              text-anchor="middle">TMT</text>
+            <text x="80" y="60" font-family="'Inter', sans-serif" font-weight="700" font-size="8.5" fill="#111111"
+              text-anchor="middle" letter-spacing="0.5">BUILD IT RIGHT</text>
+          </svg>
+        </div>
+
+        <!-- 15. MONO TMT -->
+        <div class="brand-logo-tile" title="MONO TMT">
+          <img src="assets/brand_mono.jpg" alt="MONO TMT Logo">
+        </div>
+
+        <!-- 16. GALLANTT TMT BARS -->
+        <div class="brand-logo-tile" title="GALLANTT TMT BARS">
+          <img src="assets/brand_gallantt.png" alt="GALLANTT TMT BARS Logo">
+        </div>
+
+        <!-- 17. EPOXY FUSION BONDED COATING -->
+        <div class="brand-logo-tile" title="EPOXY FUSION BONDED COATING">
+          <img src="assets/brand_epoxy_fusion.png" alt="EPOXY FUSION BONDED COATING Logo">
+        </div>
+
+        <!-- 18. EPOXY TMT BARS (FUSION BONDED) -->
+        <div class="brand-logo-tile" title="EPOXY TMT BARS (FUSION BONDED)">
+          <img src="assets/brand_epoxy_tmt.png" alt="EPOXY TMT BARS Logo">
+        </div>
+
+        <!-- 19. APL APOLLO PIPING SYSTEMS -->
+        <div class="brand-logo-tile" title="APL APOLLO PIPING SYSTEMS">
+          <img src="assets/brand_apl_apollo.png" alt="APL APOLLO Logo">
+        </div>
+
+        <!-- 20. ASIAN PIPES -->
+        <div class="brand-logo-tile" title="ASIAN PIPES">
+          <img src="assets/brand_asian.png" alt="ASIAN PIPES Logo">
+        </div>
+
+        <!-- 21. HI-TECH PIPES & FITTINGS -->
+        <div class="brand-logo-tile" title="HI-TECH PIPES & FITTINGS">
+          <img src="assets/brand_hitech.png" alt="HI-TECH PIPES & FITTINGS Logo">
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+
+
+  <!-- ==========================================================================
+     5. CONTACT US
+     ========================================================================== -->
+  <section class="premium-contact-section" id="contact-section">
+    <div class="contact-container">
+
+      <!-- Section Header -->
+      <div class="contact-header">
+        <span class="contact-badge">VISIT OR REACH US</span>
+        <h2 class="contact-main-title">Contact Us</h2>
+        <p class="contact-header-desc">
+          Connect directly with our Ahmedabad office for steel enquiries, order dispatch schedules, and quotations.
+        </p>
+      </div>
+
+      <!-- Two Column Layout -->
+      <div class="contact-layout-grid">
+
+        <!-- LEFT COLUMN: Contact Information Card -->
+        <div class="contact-left-col">
+          <div class="contact-info-card">
+
+            <!-- Office Address -->
+            <div class="contact-info-row">
+              <div class="contact-row-icon" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div class="contact-row-body">
+                <span class="contact-row-label">OFFICE ADDRESS</span>
+                <p class="contact-row-value">
+                  <strong class="contact-company-name">JANTA STEEL STORES</strong><br>
+                  606, Surya Icon, Nr. AEC Flyover,<br>
+                  Naranpura, Ahmedabad - 380013, Gujarat
+                </p>
+              </div>
+            </div>
+
+            <!-- Direct Line -->
+            <div class="contact-info-row">
+              <div class="contact-row-icon" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                  </path>
+                </svg>
+              </div>
+              <div class="contact-row-body">
+                <span class="contact-row-label">DIRECT LINE</span>
+                <p class="contact-row-value">
+                  <a href="tel:+919426032523" class="contact-row-link">+91 94260 32523</a>
+                </p>
+              </div>
+            </div>
+
+            <!-- Email Address -->
+            <div class="contact-info-row">
+              <div class="contact-row-icon" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </div>
+              <div class="contact-row-body">
+                <span class="contact-row-label">EMAIL ADDRESS</span>
+                <p class="contact-row-value contact-email-wrap">
+                  <a href="mailto:jantasteelstores.999@gmail.com"
+                    class="contact-row-link">jantasteelstores.999@gmail.com</a>
+                </p>
+              </div>
+            </div>
+
+            <!-- Instagram Handle -->
+            <div class="contact-info-row">
+              <div class="contact-row-icon" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+              </div>
+              <div class="contact-row-body">
+                <span class="contact-row-label">INSTAGRAM HANDLE</span>
+                <p class="contact-row-value">
+                  <a href="https://instagram.com/janta_steel_stores_" target="_blank" rel="noopener noreferrer"
+                    class="contact-row-link">@janta_steel_stores_</a>
+                </p>
+              </div>
+            </div>
+
+            <!-- Business Hours -->
+            <div class="contact-info-row">
+              <div class="contact-row-icon" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </div>
+              <div class="contact-row-body">
+                <span class="contact-row-label">BUSINESS HOURS</span>
+                <p class="contact-row-value">
+                  Monday – Saturday: 9:00 AM – 7:00 PM<br>
+                  Sunday: Closed
+                </p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- RIGHT COLUMN: Google Map -->
+        <div class="contact-right-col">
+          <div class="map-embed-wrapper contact-map-card">
+            <iframe
+              src="https://www.google.com/maps/embed?origin=mfe&pb=!1m2!2m1!1sJanta+Steel+Stores,+606,+Surya+Icon,+Nr.+AEC+Flyover,+Naranpura,+Ahmedabad,+Gujarat+380013"
+              title="Janta Steel Stores - 606, Surya Icon, Nr. AEC Flyover, Naranpura, Ahmedabad"
+              loading="eager"
+              allowfullscreen=""
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+     10. FOOTER
+     ========================================================================== */ -->
+  <footer class="footer-corporate">
+    <div class="footer-corporate-container">
+      <div class="footer-corporate-grid">
+
+        <!-- LEFT SIDE (45%) -->
+        <div class="footer-corp-left">
+          <h2 class="footer-corp-heading">
+            <span class="accent-red">Steel</span> You Can Rely On.
+          </h2>
+          <div class="footer-corp-socials">
+            <!-- 1. WhatsApp -->
+            <a href="https://wa.me/919426032523?text=Hello%20Janta%20Steel%20Stores" target="_blank"
+              class="footer-corp-social-btn" aria-label="WhatsApp">
+              <svg class="footer-brand-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#25D366"
+                  d="M12.008.01C5.397.01.06 5.348.057 12.001c0 2.097.546 4.142 1.587 5.946L0 24l6.245-1.637A11.94 11.94 0 0 0 12.004 24h.005c6.613 0 11.949-5.34 11.953-11.997.002-3.204-1.239-6.216-3.505-8.484A11.95 11.95 0 0 0 12.008.01z" />
+                <path fill="#FFFFFF"
+                  d="M17.343 14.54c-.29-.145-1.713-.846-1.977-.942-.266-.097-.459-.145-.653.146-.193.29-.75.942-.919 1.134-.168.193-.337.218-.627.073-2.9-1.458-4.02-2.148-5.63-4.912-.128-.218-.016-.335.093-.443.098-.098.218-.266.327-.397.11-.13.145-.218.218-.364.073-.145.037-.266-.018-.364-.055-.097-.459-1.107-.63-1.517-.166-.402-.349-.348-.48-.348-.124-.002-.266-.002-.407-.002-.142 0-.372.053-.566.266-.194.212-.74.723-.74 1.761 0 1.039.755 2.04 1.09 2.492.336.452 1.488 2.275 3.602 3.187 1.761.761 2.378.852 3.23.727.42-.061 1.353-.553 1.543-1.085.19-.533.19-1.011.134-1.107-.057-.097-.218-.145-.508-.29z" />
+              </svg>
+            </a>
+            <!-- 2. Email -->
+            <a href="mailto:jantasteelstores.999@gmail.com" class="footer-corp-social-btn" aria-label="Email">
+              <svg class="footer-brand-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2.5" fill="#111827" />
+                <path d="M2.8 5.2L12 12.2L21.2 5.2" fill="none" stroke="#FFFFFF" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <!-- 3. Phone -->
+            <a href="tel:+919426032523" class="footer-corp-social-btn" aria-label="Phone">
+              <svg class="footer-brand-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#C62828"
+                  d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z" />
+              </svg>
+            </a>
+            <!-- 4. Instagram -->
+            <a href="https://instagram.com/janta_steel_stores_" target="_blank" rel="noopener noreferrer"
+              class="footer-corp-social-btn" aria-label="Instagram">
+              <svg class="footer-brand-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <defs>
+                  <radialGradient id="ig-footer-grad" cx="30%" cy="107%" r="150%">
+                    <stop offset="0%" stop-color="#fdf497" />
+                    <stop offset="5%" stop-color="#fdf497" />
+                    <stop offset="45%" stop-color="#fd5949" />
+                    <stop offset="60%" stop-color="#d6249f" />
+                    <stop offset="90%" stop-color="#285AEB" />
+                  </radialGradient>
+                </defs>
+                <rect x="2" y="2" width="20" height="20" rx="5.5" fill="url(#ig-footer-grad)" />
+                <rect x="5.5" y="5.5" width="13" height="13" rx="3.8" fill="none" stroke="#FFFFFF" stroke-width="1.75" />
+                <circle cx="12" cy="12" r="3.1" fill="none" stroke="#FFFFFF" stroke-width="1.75" />
+                <circle cx="16.1" cy="7.9" r="1.05" fill="#FFFFFF" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- RIGHT SIDE (55%) -->
+        <div class="footer-corp-right">
+
+          <!-- Column 1: Company -->
+          <div class="footer-corp-col">
+            <h3 class="footer-corp-title">Company</h3>
+            <ul class="footer-corp-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="products.html">Products</a></li>
+              <li><a href="index.html#contact-section">Contact</a></li>
+              <li><a href="quote.html">Request Quote</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 2: Products -->
+          <div class="footer-corp-col">
+            <h3 class="footer-corp-title">Products</h3>
+            <ul class="footer-corp-links">
+              <li><a href="products.html?filter=reinforcement">TMT Bars</a></li>
+              <li><a href="products.html?filter=structural">Angles</a></li>
+              <li><a href="products.html?filter=structural">Channels</a></li>
+              <li><a href="products.html?filter=piping">Pipes & Tubes</a></li>
+              <li><a href="products.html?filter=sheets">Sheets & Plates</a></li>
+              <li><a href="products.html?filter=structural">Beams</a></li>
+              <li><a href="products.html?filter=sheets">GI Sheets</a></li>
+              <li><a href="products.html?filter=structural">Structural Sections</a></li>
+              <li><a href="products.html?filter=piping">MS Pipes</a></li>
+              <li><a href="products.html?filter=sheets">E250 / E350 Plates</a></li>
+              <li><a href="products.html?filter=reinforcement">Fusion Bonded Epoxy Coated TMT Bars</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 3: Support -->
+          <div class="footer-corp-col">
+            <h3 class="footer-corp-title">Support</h3>
+            <div class="footer-corp-support-info">
+
+              <div class="footer-corp-support-item">
+                <span class="footer-corp-support-label">Phone Numbers</span>
+                <p class="footer-corp-support-value">
+                  <a href="tel:+919427340899">+91 94273 40899</a><br>
+                  <a href="tel:+919426032523">+91 94260 32523</a><br>
+                  <a href="tel:+919429751299">+91 94297 51299</a>
+                </p>
+              </div>
+
+              <div class="footer-corp-support-item">
+                <span class="footer-corp-support-label">Business Hours</span>
+                <p class="footer-corp-support-value">
+                  Monday – Saturday<br>
+                  9:00 AM – 7:00 PM<br>
+                  Sunday: Closed
+                </p>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Divider line -->
+      <hr class="footer-corp-divider">
+
+      <!-- Bottom Brand and Copyright Area -->
+      <div class="footer-corp-bottom">
+        <h2 class="footer-corp-brand"><span class="accent-red">Janta</span> Steel Stores</h2>
+        <p class="footer-corp-copyright">
+          &copy; 2026 Janta Steel Stores. All Rights Reserved. Designed by <span class="author-highlight">Krisha Mehta</span>
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- FLOATING WIDGETS (WHATSAPP, PHONE, SCROLL TO TOP) -->
+  <div class="floating-actions-container">
+    <a href="https://wa.me/919426032523?text=Hello%20Janta%20Steel%20Stores%2C%20I%20would%20like%20to%20request%20a%20quotation%20for..."
+      class="float-btn float-whatsapp-new" target="_blank" aria-label="WhatsApp" data-cursor="chat">
+      <svg class="whatsapp-float-svg" viewBox="0 0 24 24" aria-hidden="true">
+        <path fill="#25D366"
+          d="M12.008.01C5.397.01.06 5.348.057 12.001c0 2.097.546 4.142 1.587 5.946L0 24l6.245-1.637A11.94 11.94 0 0 0 12.004 24h.005c6.613 0 11.949-5.34 11.953-11.997.002-3.204-1.239-6.216-3.505-8.484A11.95 11.95 0 0 0 12.008.01z" />
+        <path fill="#FFFFFF"
+          d="M17.343 14.54c-.29-.145-1.713-.846-1.977-.942-.266-.097-.459-.145-.653.146-.193.29-.75.942-.919 1.134-.168.193-.337.218-.627.073-2.9-1.458-4.02-2.148-5.63-4.912-.128-.218-.016-.335.093-.443.098-.098.218-.266.327-.397.11-.13.145-.218.218-.364.073-.145.037-.266-.018-.364-.055-.097-.459-1.107-.63-1.517-.166-.402-.349-.348-.48-.348-.124-.002-.266-.002-.407-.002-.142 0-.372.053-.566.266-.194.212-.74.723-.74 1.761 0 1.039.755 2.04 1.09 2.492.336.452 1.488 2.275 3.602 3.187 1.761.761 2.378.852 3.23.727.42-.061 1.353-.553 1.543-1.085.19-.533.19-1.011.134-1.107-.057-.097-.218-.145-.508-.29z" />
+      </svg>
+    </a>
+    <a href="tel:+919426032523" class="float-btn float-phone-new" aria-label="Call Office" data-cursor="call">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+        style="color: #111827;">
+        <path
+          d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+        </path>
+      </svg>
+    </a>
+    <button class="float-btn float-scroll-top-new" aria-label="Scroll to top" data-cursor="top">
+      <svg class="progress-ring" width="64" height="64" aria-hidden="true"
+        style="position: absolute; top:0; left:0; transform: rotate(-90deg);">
+        <circle class="progress-ring-circle" stroke="var(--accent-red)" stroke-width="3" fill="transparent" r="28"
+          cx="32" cy="32" />
+      </svg>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+        style="position: relative; z-index: 10; color: #111827;">
+        <line x1="12" y1="19" x2="12" y2="5"></line>
+        <polyline points="5 12 12 5 19 12"></polyline>
+      </svg>
+    </button>
+  </div>
+
+  <!-- GET QUOTE MODAL -->
+  <div class="quote-modal-overlay" id="quote-modal-overlay" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-labelledby="quote-modal-title">
+    <div class="quote-modal-card" id="quote-modal-card" data-lenis-prevent>
+      <button type="button" class="quote-modal-close" id="quote-modal-close" aria-label="Close quotation modal">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="quote-modal-header">
+        <h2 class="quote-modal-title" id="quote-modal-title">Request a Quotation</h2>
+        <p class="quote-modal-subtitle">Transparent pricing with prompt response from our team.</p>
+      </div>
+
+      <form class="janta-inquiry-form quote-modal-form" id="quote-modal-form" novalidate>
+        <div class="quote-modal-grid">
+          <div class="quote-modal-row">
+            <div class="form-group quote-form-group">
+              <label class="quote-form-label" for="modal-quote-name">FULL NAME <span class="req-mark">*</span></label>
+              <input type="text" id="modal-quote-name" name="name" class="form-control quote-form-control"
+                placeholder="Your name" required autocomplete="name">
+            </div>
+
+            <div class="form-group quote-form-group">
+              <label class="quote-form-label" for="modal-quote-phone">PHONE NUMBER <span class="req-mark">*</span></label>
+              <input type="tel" id="modal-quote-phone" name="phone" class="form-control quote-form-control"
+                placeholder="+91 98XXX XXXXX" required autocomplete="tel">
+            </div>
+          </div>
+
+          <div class="quote-modal-row">
+            <div class="form-group quote-form-group">
+              <label class="quote-form-label" for="modal-quote-email">EMAIL ADDRESS</label>
+              <input type="email" id="modal-quote-email" name="email" class="form-control quote-form-control"
+                placeholder="name@company.com" autocomplete="email">
+            </div>
+
+            <div class="form-group quote-form-group">
+              <label class="quote-form-label" for="modal-quote-company">COMPANY / PROJECT</label>
+              <input type="text" id="modal-quote-company" name="company" class="form-control quote-form-control"
+                placeholder="Firm or site name" autocomplete="organization">
+            </div>
+          </div>
+
+          <div class="quote-modal-row">
+            <div class="form-group quote-form-group">
+              <label class="quote-form-label" for="modal-quote-category">PRODUCT CATEGORY <span class="req-mark">*</span></label>
+              <div class="quote-select-wrap">
+                <select id="modal-quote-category" name="product" class="form-control quote-form-control" required>
+                  <option value="" disabled selected>Select category...</option>
+                  <option value="TMT Bars">TMT Bars</option>
+                  <option value="MS Pipes">MS Pipes</option>
+                  <option value="Pipes & Tubes">Pipes &amp; Tubes</option>
+                  <option value="Structural Sections">Structural Sections</option>
+                  <option value="Angles">Angles</option>
+                  <option value="Channels">Channels</option>
+                  <option value="Beams">Beams</option>
+                  <option value="Sheets & Plates">Sheets &amp; Plates</option>
+                  <option value="GI Sheets">GI Sheets</option>
+                  <option value="Color Coated Sheets">Color Coated Sheets</option>
+                  <option value="E250 / E350 Plates">E250 / E350 Plates</option>
+                  <option value="Fusion Bonded Epoxy Coated TMT Bars">Fusion Bonded Epoxy Coated TMT Bars</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group quote-form-group">
+              <label class="quote-form-label" for="modal-quote-location">DELIVERY LOCATION</label>
+              <input type="text" id="modal-quote-location" name="city" class="form-control quote-form-control"
+                placeholder="City / Site area">
+            </div>
+          </div>
+
+          <div class="form-group quote-form-group quote-modal-full">
+            <label class="quote-form-label" for="modal-quote-details">REQUIREMENT DETAILS</label>
+            <textarea id="modal-quote-details" name="message"
+              class="form-control quote-form-control quote-form-textarea"
+              placeholder="Preferred brand, sizes, or delivery timeline"></textarea>
+          </div>
+
+          <div class="quote-modal-submit-wrap">
+            <button type="submit" class="quote-modal-submit-btn form-submit-btn">
+              Submit Quotation Request
+            </button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Interactive Scripts (GSAP, Swiper, Lenis, LightGallery) -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/split-type"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11.1.1/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lightgallery@2.7.2/lightgallery.min.js"></script>
+
+  <!-- Core Page Scripts -->
+  <script src="js/products-data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/quote.js"></script>
+  <script>
+    function sendContactForm(event) {
+      event.preventDefault();
+      const name = document.getElementById('contact-form-name').value;
+      const email = document.getElementById('contact-form-email').value;
+      const phone = document.getElementById('contact-form-phone').value;
+      const msg = document.getElementById('contact-form-message').value;
+
+      const text = `Hello Janta Steel Stores,\n\nI would like to submit a contact inquiry:\n- *Name*: ${name}\n- *Email*: ${email}\n- *Phone*: ${phone}\n- *Message*: ${msg}`;
+      const url = `https://wa.me/919426032523?text=${encodeURIComponent(text)}`;
+      window.open(url, '_blank');
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      setTimeout(() => {
+        if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
+          gsap.registerPlugin(ScrollTrigger);
+
+          // Timeline for About Janta Steel Section
+          const aboutTl = gsap.timeline({
+            scrollTrigger: {
+              trigger: '.about-janta-steel',
+              start: 'top 75%',
+              toggleActions: 'play none none none'
+            }
+          });
+
+          aboutTl.from('.about-left', { opacity: 0, x: -50, duration: 1.0, ease: 'power3.out' })
+            .from('.about-right', { opacity: 0, x: 50, duration: 1.0, ease: 'power3.out' }, '-=0.8')
+            .from('.about-stat-badge', { scale: 0.8, opacity: 0, duration: 0.6, ease: 'back.out(1.7)' }, '-=0.4');
+
+          // Timeline for Left Column elements
+          const leftTl = gsap.timeline({
+            scrollTrigger: {
+              trigger: '.why-choose-us',
+              start: 'top 75%',
+              toggleActions: 'play none none none'
+            }
+          });
+
+          leftTl.from('.wcu-eyebrow-container', { opacity: 0, y: 30, duration: 0.8, ease: 'power2.out' })
+            .from('.wcu-title', { opacity: 0, y: 80, duration: 1.0, ease: 'power3.out' }, '-=0.6')
+            .from('.wcu-title-divider', { scaleX: 0, transformOrigin: 'left center', duration: 0.6, ease: 'power2.out' }, '-=0.8')
+            .from('.wcu-subtitle', { opacity: 0, y: 30, duration: 0.8, ease: 'power2.out' }, '-=0.5')
+            .from('.wcu-watermark', { opacity: 0, duration: 1.0, ease: 'power2.out' }, '-=0.8')
+            .from('.wcu-image-container', { x: -100, opacity: 0, duration: 1.2, ease: 'power3.out' }, '-=0.8')
+            .from('.circular-badge', { scale: 0.7, opacity: 0, duration: 0.8, ease: 'back.out(1.5)' }, '-=0.6');
+
+          // Timeline for Right Column grid items
+          const rightTl = gsap.timeline({
+            scrollTrigger: {
+              trigger: '.wcu-grid',
+              start: 'top 75%',
+              toggleActions: 'play none none none'
+            }
+          });
+
+          // Reveal cards sequentially
+          rightTl.from('.wcu-card', {
+            opacity: 0,
+            y: 60,
+            duration: 1.0,
+            stagger: 0.12,
+            ease: 'power3.out'
+          });
+
+          // Sequentially trigger sub-elements (numbers, icons, lines)
+          const cards = document.querySelectorAll('.wcu-card');
+          cards.forEach(card => {
+            const num = card.querySelector('.wcu-number');
+            const icon = card.querySelector('.wcu-icon-box');
+            const line = card.querySelector('.wcu-card-line');
+
+            gsap.from(num, {
+              opacity: 0,
+              duration: 1.0,
+              delay: 0.3,
+              scrollTrigger: {
+                trigger: card,
+                start: 'top 85%',
+                toggleActions: 'play none none none'
+              }
+            });
+
+            gsap.from(icon, {
+              rotation: -20,
+              duration: 1.2,
+              ease: 'power2.out',
+              scrollTrigger: {
+                trigger: card,
+                start: 'top 85%',
+                toggleActions: 'play none none none'
+              }
+            });
+
+            gsap.from(line, {
+              width: 0,
+              duration: 0.8,
+              ease: 'power2.out',
+              scrollTrigger: {
+                trigger: card,
+                start: 'top 85%',
+                toggleActions: 'play none none none'
+              }
+            });
+          });
+
+          // Timeline for Brand Showcase Section
+          const brandTl = gsap.timeline({
+            scrollTrigger: {
+              trigger: '.brand-showcase',
+              start: 'top 75%',
+              toggleActions: 'play none none none'
+            }
+          });
+
+          brandTl.from('.brand-showcase-header', { opacity: 0, y: 50, duration: 1.0, ease: 'power3.out' })
+            .from('.brand-logo-tile', {
+              opacity: 0,
+              y: 30,
+              duration: 0.8,
+              stagger: 0.06,
+              ease: 'power2.out'
+            }, '-=0.4')
+            .from('.brand-product-strip', { opacity: 0, y: 30, duration: 0.8, ease: 'power2.out' }, '-=0.4');
+
+          // Timeline for Premium Contact Section
+          const contactTl = gsap.timeline({
+            scrollTrigger: {
+              trigger: '.premium-contact-section',
+              start: 'top 75%',
+              toggleActions: 'play none none none'
+            }
+          });
+
+          contactTl.from('.premium-contact-section', { opacity: 0, y: 50, duration: 1.0, ease: 'power3.out' })
+            .from('.contact-left-col', { opacity: 0, x: -40, duration: 0.9, ease: 'power3.out' }, '-=0.8')
+            .from('.contact-right-col', { opacity: 0, x: 40, duration: 0.9, ease: 'power3.out' }, '-=0.9');
+        }
+      }, 300);
+    });
+  </script>
+</body>
+
+</html>
